@@ -696,7 +696,7 @@ progress::-moz-progress-bar { background:var(--accent); }
 .reqRow h3 {grid-column:2;grid-row:1;font:bold .97rem Georgia,serif;}
 .reqRow p,.reqRow>strong {grid-column:2/-1;color:var(--muted);}
 .reqRow .btn {position:absolute;inset:0;width:100%;font-size:0;color:transparent;background:transparent;}.reqRow .btn svg {display:none;}
-.riskDigest button small {margin-left:auto;background:var(--tint);padding:2px 6px;}
+.riskDigest button small {margin-left:auto;background:var(--tint);padding:2px 6px;white-space:nowrap;flex-shrink:0;}
 .mapLayout .graph {height:clamp(380px,58vh,650px);background:var(--bg);border:1px solid var(--line);border-radius:5px;}
 .mapDetail {border-left:1px solid var(--line);padding-left:18px;}
 .mapDetail .paper {padding:14px;background:transparent;}
