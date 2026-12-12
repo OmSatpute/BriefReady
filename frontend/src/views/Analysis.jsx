@@ -37,7 +37,10 @@ export function Analysis({ project, mutate, busy, go }) {
             disabled={busy}
             onClick={() => mutate("/analyze")}
           >
-            Analyze request
+            <span>Analyze request</span>
+            {busy && (
+              <span className="analysisSpinner" role="status" aria-label="Analysis in progress" />
+            )}
           </Button>
         </div>
       )}

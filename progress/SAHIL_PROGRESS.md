@@ -13,6 +13,7 @@ Status: Sahil confirmed the build window is open. The frontend was developed fro
 - Codex authored the new frontend, tests, wireframes and handoff with Sahil’s direction. The supplied API contracts and synthetic data were used as references and test inputs.
 
 ## Completed work
+- 2026-12-13 — Removed the global backend health failure footer from the frontend and added an accessible inline spinner to the requirement analysis action while its request is pending. No API contract or dependency changes.
 - 2026-12-10 — Adapted the frontend to Sahil’s three dashboard references. Added a searchable project index, requirement rows paired with a source-evidence panel, and a graph inspector with a relationship summary. The production build and all six Chromium workflow tests passed. The dashboard uses the existing v0.1 data.
 - 2026-12-10 — Redesigned the project list, evidence workspace, readiness summary, shared navigation and offline preview controls. Inspected desktop and phone screenshots and corrected wrapping on the status filter. The preview uses the supplied synthetic stages and is available only in development.
 - 2026-12-10 — Reviewed the complete assignment, OpenAPI, AI schema and synthetic fixtures. All 20 files in the shared checksum manifest matched. No existing frontend or Git repository was present in the extracted kit.

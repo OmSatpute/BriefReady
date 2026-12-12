@@ -322,12 +322,6 @@ function Workspace({ api, disconnect }) {
             analysis.
           </footer>
         )}
-        {health.error && (
-          <footer>
-            Backend health check unavailable.{" "}
-            <Button onClick={health.retry}>Retry health check</Button>
-          </footer>
-        )}
       </main>
     </div>
   );
