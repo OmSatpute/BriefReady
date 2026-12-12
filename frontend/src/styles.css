@@ -756,4 +756,4 @@ progress::-moz-progress-bar { background:var(--accent); }
 }
 .analysisSpinner { display:inline-block; width:15px; height:15px; margin-left:9px; border:2px solid currentColor; border-right-color:transparent; border-radius:50%; vertical-align:middle; animation:analysisSpin .7s linear infinite; }
 @keyframes analysisSpin { to { transform:rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .analysisSpinner { animation-duration:1.8s; } }
+@media (prefers-reduced-motion: reduce) { .analysisSpinner { animation:analysisSpin .7s linear infinite !important; } }
