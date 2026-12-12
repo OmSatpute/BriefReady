@@ -1,0 +1,256 @@
+{
+  "$defs": {
+    "AIDependency": {
+      "additionalProperties": false,
+      "properties": {
+        "requirement_id": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Requirement Id",
+          "type": "string"
+        },
+        "affected_area": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Affected Area",
+          "type": "string"
+        },
+        "explanation": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Explanation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "requirement_id",
+        "affected_area",
+        "explanation"
+      ],
+      "title": "AIDependency",
+      "type": "object"
+    },
+    "AIQuestion": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "requirement_id": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Requirement Id",
+          "type": "string"
+        },
+        "question": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Question",
+          "type": "string"
+        },
+        "priority": {
+          "enum": [
+            "critical",
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Priority",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "requirement_id",
+        "question",
+        "priority"
+      ],
+      "title": "AIQuestion",
+      "type": "object"
+    },
+    "AIRequirement": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "statement": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Statement",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "objectives",
+            "scope",
+            "functional",
+            "design",
+            "timeline",
+            "budget",
+            "responsibilities",
+            "acceptance",
+            "technical"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "unclear",
+            "missing"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "maxLength": 4000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence"
+        },
+        "deliverable": {
+          "default": false,
+          "title": "Deliverable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "statement",
+        "category",
+        "status"
+      ],
+      "title": "AIRequirement",
+      "type": "object"
+    },
+    "AIRisk": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 250,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "requirement_ids": {
+          "items": {
+            "maxLength": 250,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "title": "Requirement Ids",
+          "type": "array"
+        },
+        "type": {
+          "enum": [
+            "contradiction",
+            "timeline",
+            "budget",
+            "technical",
+            "scope",
+            "blocker",
+            "other"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "critical",
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "description": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "requirement_ids",
+        "type",
+        "severity",
+        "description"
+      ],
+      "title": "AIRisk",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "project_type": {
+      "maxLength": 250,
+      "minLength": 1,
+      "title": "Project Type",
+      "type": "string"
+    },
+    "requirements": {
+      "items": {
+        "$ref": "#/$defs/AIRequirement"
+      },
+      "maxItems": 100,
+      "title": "Requirements",
+      "type": "array"
+    },
+    "risks": {
+      "items": {
+        "$ref": "#/$defs/AIRisk"
+      },
+      "maxItems": 100,
+      "title": "Risks",
+      "type": "array"
+    },
+    "questions": {
+      "items": {
+        "$ref": "#/$defs/AIQuestion"
+      },
+      "maxItems": 100,
+      "title": "Questions",
+      "type": "array"
+    },
+    "dependencies": {
+      "items": {
+        "$ref": "#/$defs/AIDependency"
+      },
+      "maxItems": 100,
+      "title": "Dependencies",
+      "type": "array"
+    }
+  },
+  "required": [
+    "project_type",
+    "requirements"
+  ],
+  "title": "Analysis",
+  "type": "object"
+}

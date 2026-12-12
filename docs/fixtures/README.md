@@ -1,0 +1,3 @@
+# Synthetic API response fixtures
+
+These files were captured by exercising the existing v0.1 backend in its demo mode with an in-memory SQLite database. They are not live AI output or user research. IDs and timestamps are example values; use actual returned IDs/revisions in the real application. Never display fixture results as real analysis. The frontend may use them in isolated development/testing until a live backend is available. The fixture sequence is create → analyze (40%) → pending clarification (40%) → approved clarification (45%, blocker still present) → reviewed risk resolution → baseline approval → scope comparison. Other files show reads, a stale-revision error and Markdown export. No workspace token is included.

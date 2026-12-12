@@ -1,0 +1,129 @@
+{
+  "project_type": "website",
+  "requirements": [
+    {
+      "id": "r1",
+      "title": "Website",
+      "statement": "Build a five-page website",
+      "category": "scope",
+      "status": "confirmed",
+      "evidence": "Build a five-page website",
+      "deliverable": true
+    },
+    {
+      "id": "r2",
+      "title": "Contact form",
+      "statement": "Include a contact form",
+      "category": "functional",
+      "status": "confirmed",
+      "evidence": "with a contact form",
+      "deliverable": true
+    },
+    {
+      "id": "r3",
+      "title": "Design direction",
+      "statement": "Modern design needs clarification",
+      "category": "design",
+      "status": "unclear",
+      "evidence": "modern",
+      "deliverable": false
+    },
+    {
+      "id": "r4",
+      "title": "Deadline",
+      "statement": "Exact deadline not defined",
+      "category": "timeline",
+      "status": "unclear",
+      "evidence": "ASAP",
+      "deliverable": false
+    },
+    {
+      "id": "r5",
+      "title": "Budget",
+      "statement": "Budget not specified",
+      "category": "budget",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false
+    },
+    {
+      "id": "r6",
+      "title": "Content ownership",
+      "statement": "Content responsibility not specified",
+      "category": "responsibilities",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false
+    },
+    {
+      "id": "r7",
+      "title": "Acceptance criteria",
+      "statement": "Acceptance criteria not specified",
+      "category": "acceptance",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false
+    },
+    {
+      "id": "r8",
+      "title": "Project objective",
+      "statement": "Business objective not specified",
+      "category": "objectives",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false
+    },
+    {
+      "id": "r9",
+      "title": "Technical constraints",
+      "statement": "Technical constraints not specified",
+      "category": "technical",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false
+    }
+  ],
+  "risks": [
+    {
+      "id": "risk1",
+      "requirement_ids": [
+        "r4"
+      ],
+      "type": "blocker",
+      "severity": "critical",
+      "description": "An exact deadline is needed before committing to a schedule."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "requirement_id": "r4",
+      "question": "What is the exact delivery deadline?",
+      "priority": "critical"
+    },
+    {
+      "id": "q2",
+      "requirement_id": "r3",
+      "question": "What design style or reference should be used?",
+      "priority": "high"
+    },
+    {
+      "id": "q3",
+      "requirement_id": "r5",
+      "question": "What is the budget?",
+      "priority": "high"
+    }
+  ],
+  "dependencies": [
+    {
+      "requirement_id": "r4",
+      "affected_area": "Delivery planning",
+      "explanation": "Scheduling depends on the agreed deadline."
+    },
+    {
+      "requirement_id": "r3",
+      "affected_area": "UI design",
+      "explanation": "Design direction affects the initial visual design."
+    }
+  ]
+}

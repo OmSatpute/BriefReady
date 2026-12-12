@@ -1,0 +1,26 @@
+name: Render keep-alive
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: vars.BACKEND_HEALTH_URL != '' && vars.AI_HEALTH_URL != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping Render health endpoints
+        env:
+          BACKEND_HEALTH_URL: ${{ vars.BACKEND_HEALTH_URL }}
+          AI_HEALTH_URL: ${{ vars.AI_HEALTH_URL }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --connect-timeout 10 --max-time 90 \
+            "$BACKEND_HEALTH_URL" --output /dev/null
+          curl --fail --silent --show-error --connect-timeout 10 --max-time 90 \
+            "$AI_HEALTH_URL" --output /dev/null

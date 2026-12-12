@@ -1,0 +1,8 @@
+{
+  "baseline_revision": 5,
+  "added": [
+    "Add payment gateway"
+  ],
+  "removed": [],
+  "method": "Exact normalized statement comparison; semantic changes require review."
+}

@@ -1,0 +1,348 @@
+{
+  "id": "a6250e4a-ae44-41ca-8648-c2fc32ae4304",
+  "title": "Sample website",
+  "original_request": "Build a five-page website with a contact form. Make it modern and deliver it ASAP.",
+  "revision": 1,
+  "created_at": "2026-12-10T07:59:33.116524+00:00",
+  "updated_at": "2026-12-10T07:59:33.129035+00:00",
+  "project_type": "website",
+  "analysis_mode": "demo",
+  "requirements": [
+    {
+      "id": "6fd79c24-5033-4237-b8e2-9d4e577c82e0",
+      "title": "Website",
+      "statement": "Build a five-page website",
+      "category": "scope",
+      "status": "confirmed",
+      "evidence": "Build a five-page website",
+      "deliverable": true,
+      "origin": "original_request",
+      "evidence_span": {
+        "start": 0,
+        "end": 25,
+        "offset_unit": "unicode_code_point"
+      },
+      "review_required": false
+    },
+    {
+      "id": "cc32f428-1b5d-43c6-8324-a996431c5d99",
+      "title": "Contact form",
+      "statement": "Include a contact form",
+      "category": "functional",
+      "status": "confirmed",
+      "evidence": "with a contact form",
+      "deliverable": true,
+      "origin": "original_request",
+      "evidence_span": {
+        "start": 26,
+        "end": 45,
+        "offset_unit": "unicode_code_point"
+      },
+      "review_required": false
+    },
+    {
+      "id": "fc4a60df-ee97-4c69-8c6d-e38653aeb7df",
+      "title": "Design direction",
+      "statement": "Modern design needs clarification",
+      "category": "design",
+      "status": "unclear",
+      "evidence": "modern",
+      "deliverable": false,
+      "origin": "original_request",
+      "evidence_span": {
+        "start": 55,
+        "end": 61,
+        "offset_unit": "unicode_code_point"
+      },
+      "review_required": false
+    },
+    {
+      "id": "a3103e81-9dbb-4ef3-8a75-4ec68af0590d",
+      "title": "Deadline",
+      "statement": "Exact deadline not defined",
+      "category": "timeline",
+      "status": "unclear",
+      "evidence": "ASAP",
+      "deliverable": false,
+      "origin": "original_request",
+      "evidence_span": {
+        "start": 77,
+        "end": 81,
+        "offset_unit": "unicode_code_point"
+      },
+      "review_required": false
+    },
+    {
+      "id": "d3cd9049-face-4fad-acad-626777001f8a",
+      "title": "Budget",
+      "statement": "Budget not specified",
+      "category": "budget",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false,
+      "origin": null,
+      "evidence_span": null,
+      "review_required": false
+    },
+    {
+      "id": "d9ba837c-6ed5-4286-8962-26e2762350ac",
+      "title": "Content ownership",
+      "statement": "Content responsibility not specified",
+      "category": "responsibilities",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false,
+      "origin": null,
+      "evidence_span": null,
+      "review_required": false
+    },
+    {
+      "id": "54d7d567-50fb-4e17-9143-2a7f5dc52504",
+      "title": "Acceptance criteria",
+      "statement": "Acceptance criteria not specified",
+      "category": "acceptance",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false,
+      "origin": null,
+      "evidence_span": null,
+      "review_required": false
+    },
+    {
+      "id": "98538214-37c2-4d19-a713-ac91e34d0377",
+      "title": "Project objective",
+      "statement": "Business objective not specified",
+      "category": "objectives",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false,
+      "origin": null,
+      "evidence_span": null,
+      "review_required": false
+    },
+    {
+      "id": "cd7dfb8b-b0eb-4e4c-acc2-8f5842812873",
+      "title": "Technical constraints",
+      "statement": "Technical constraints not specified",
+      "category": "technical",
+      "status": "missing",
+      "evidence": null,
+      "deliverable": false,
+      "origin": null,
+      "evidence_span": null,
+      "review_required": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "ed38b202-6aed-4054-9f6d-95170b61b249",
+      "requirement_id": "a3103e81-9dbb-4ef3-8a75-4ec68af0590d",
+      "question": "What is the exact delivery deadline?",
+      "priority": "critical",
+      "status": "open"
+    },
+    {
+      "id": "ce375794-a376-4466-899b-8b7407503bbb",
+      "requirement_id": "fc4a60df-ee97-4c69-8c6d-e38653aeb7df",
+      "question": "What design style or reference should be used?",
+      "priority": "high",
+      "status": "open"
+    },
+    {
+      "id": "df5a3b28-4172-46c6-ae75-f6b12984469f",
+      "requirement_id": "d3cd9049-face-4fad-acad-626777001f8a",
+      "question": "What is the budget?",
+      "priority": "high",
+      "status": "open"
+    },
+    {
+      "id": "176ac0e9-5591-4f03-8cc3-7823de51e6bd",
+      "requirement_id": "d9ba837c-6ed5-4286-8962-26e2762350ac",
+      "question": "Please clarify: Content ownership.",
+      "priority": "medium",
+      "status": "open"
+    },
+    {
+      "id": "61d9ed35-f17b-4030-a382-78926daf4224",
+      "requirement_id": "54d7d567-50fb-4e17-9143-2a7f5dc52504",
+      "question": "Please clarify: Acceptance criteria.",
+      "priority": "medium",
+      "status": "open"
+    },
+    {
+      "id": "d0f26f83-8992-4d07-b6db-2c8649e5f948",
+      "requirement_id": "98538214-37c2-4d19-a713-ac91e34d0377",
+      "question": "Please clarify: Project objective.",
+      "priority": "medium",
+      "status": "open"
+    },
+    {
+      "id": "23c4e887-b163-4dbd-8e45-112dfe9a71db",
+      "requirement_id": "cd7dfb8b-b0eb-4e4c-acc2-8f5842812873",
+      "question": "Please clarify: Technical constraints.",
+      "priority": "medium",
+      "status": "open"
+    }
+  ],
+  "risks": [
+    {
+      "id": "1ae910b0-5d82-4f89-af3c-6082cf2730c1",
+      "requirement_ids": [
+        "a3103e81-9dbb-4ef3-8a75-4ec68af0590d"
+      ],
+      "type": "blocker",
+      "severity": "critical",
+      "description": "An exact deadline is needed before committing to a schedule.",
+      "status": "open",
+      "resolution_note": null
+    }
+  ],
+  "dependencies": [
+    {
+      "requirement_id": "a3103e81-9dbb-4ef3-8a75-4ec68af0590d",
+      "affected_area": "Delivery planning",
+      "explanation": "Scheduling depends on the agreed deadline.",
+      "inferred": true
+    },
+    {
+      "requirement_id": "fc4a60df-ee97-4c69-8c6d-e38653aeb7df",
+      "affected_area": "UI design",
+      "explanation": "Design direction affects the initial visual design.",
+      "inferred": true
+    }
+  ],
+  "clarifications": [],
+  "notes": "",
+  "baseline": null,
+  "validation_warnings": [],
+  "readiness": {
+    "score": 40.0,
+    "categories": {
+      "objectives": {
+        "weight": 10,
+        "completeness": 0.0
+      },
+      "scope": {
+        "weight": 20,
+        "completeness": 100.0
+      },
+      "functional": {
+        "weight": 20,
+        "completeness": 50.0
+      },
+      "design": {
+        "weight": 10,
+        "completeness": 50.0
+      },
+      "timeline": {
+        "weight": 10,
+        "completeness": 50.0
+      },
+      "budget": {
+        "weight": 10,
+        "completeness": 0.0
+      },
+      "responsibilities": {
+        "weight": 10,
+        "completeness": 0.0
+      },
+      "acceptance": {
+        "weight": 10,
+        "completeness": 0.0
+      }
+    },
+    "counts": {
+      "confirmed": 2,
+      "unclear": 2,
+      "missing": 5
+    },
+    "critical_blockers": [
+      "1ae910b0-5d82-4f89-af3c-6082cf2730c1"
+    ],
+    "method": "Weighted completeness heuristic; not a feasibility guarantee."
+  },
+  "brief": {
+    "title": "Sample website",
+    "confirmed_requirements": [
+      {
+        "id": "6fd79c24-5033-4237-b8e2-9d4e577c82e0",
+        "category": "scope",
+        "statement": "Build a five-page website",
+        "origin": "original_request",
+        "evidence": "Build a five-page website"
+      },
+      {
+        "id": "cc32f428-1b5d-43c6-8324-a996431c5d99",
+        "category": "functional",
+        "statement": "Include a contact form",
+        "origin": "original_request",
+        "evidence": "with a contact form"
+      }
+    ],
+    "unresolved": [
+      {
+        "id": "fc4a60df-ee97-4c69-8c6d-e38653aeb7df",
+        "title": "Design direction",
+        "value": "To be confirmed"
+      },
+      {
+        "id": "a3103e81-9dbb-4ef3-8a75-4ec68af0590d",
+        "title": "Deadline",
+        "value": "To be confirmed"
+      },
+      {
+        "id": "d3cd9049-face-4fad-acad-626777001f8a",
+        "title": "Budget",
+        "value": "To be confirmed"
+      },
+      {
+        "id": "d9ba837c-6ed5-4286-8962-26e2762350ac",
+        "title": "Content ownership",
+        "value": "To be confirmed"
+      },
+      {
+        "id": "54d7d567-50fb-4e17-9143-2a7f5dc52504",
+        "title": "Acceptance criteria",
+        "value": "To be confirmed"
+      },
+      {
+        "id": "98538214-37c2-4d19-a713-ac91e34d0377",
+        "title": "Project objective",
+        "value": "To be confirmed"
+      },
+      {
+        "id": "cd7dfb8b-b0eb-4e4c-acc2-8f5842812873",
+        "title": "Technical constraints",
+        "value": "To be confirmed"
+      }
+    ],
+    "user_notes": "",
+    "notes_are_client_confirmed": false
+  },
+  "checklist": [
+    {
+      "requirement_id": "6fd79c24-5033-4237-b8e2-9d4e577c82e0",
+      "label": "Build a five-page website"
+    },
+    {
+      "requirement_id": "cc32f428-1b5d-43c6-8324-a996431c5d99",
+      "label": "Include a contact form"
+    }
+  ],
+  "impact_map": [
+    {
+      "requirement_id": "a3103e81-9dbb-4ef3-8a75-4ec68af0590d",
+      "affected_area": "Delivery planning",
+      "explanation": "Scheduling depends on the agreed deadline.",
+      "inferred": true,
+      "requirement_status": "unclear"
+    },
+    {
+      "requirement_id": "fc4a60df-ee97-4c69-8c6d-e38653aeb7df",
+      "affected_area": "UI design",
+      "explanation": "Design direction affects the initial visual design.",
+      "inferred": true,
+      "requirement_status": "unclear"
+    }
+  ]
+}

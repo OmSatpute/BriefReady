@@ -1,0 +1,52 @@
+import { expect, test } from "@playwright/test";
+import { randomUUID } from "node:crypto";
+
+test("frontend, backend and AI service agree on analysis and clarification", async ({ page }) => {
+  await page.goto("/");
+  const email = randomUUID() + "@example.test";
+  const password = randomUUID();
+  await page.getByRole("button", { name: "Create an account" }).click();
+  await page.getByLabel("Email", { exact: true }).fill(email);
+  await page.getByLabel("Password", { exact: true }).fill(password);
+  await page.getByRole("button", { name: "Create account", exact: true }).click();
+  await page.getByRole("button", { name: "New project" }).click();
+  await page.getByLabel("Project title").fill("Integration sample");
+  await page.getByRole("button", { name: "Use synthetic sample" }).click();
+  await page.getByRole("button", { name: "Create project" }).click();
+  const analyzed = page.waitForResponse(r => r.url().endsWith("/analyze"));
+  await page.getByRole("button", { name: "Analyze request" }).click();
+  expect((await (await analyzed).json()).analysis_mode).toBe("http");
+  const navigate = name => page.getByRole("navigation").getByRole("link", { name, exact: true }).click();
+  await navigate("Readiness");
+  await expect(page.locator(".bigScore")).toHaveText("40%");
+  await navigate("Clarifications");
+  await page.getByLabel("Client answer", { exact: true }).first().fill("Deliver by 20 December 2026");
+  await page.getByRole("button", { name: "Record pending answer" }).first().click();
+  await page.getByRole("checkbox", { name: /I confirm/ }).check();
+  await page.getByRole("button", { name: "Approve answer" }).click();
+  await expect(page.getByText("Approved answer", { exact: true })).toBeVisible();
+  await navigate("Readiness");
+  await expect(page.locator(".bigScore")).toHaveText("45%");
+  await page.reload();
+  await expect(page.locator(".bigScore")).toHaveText("45%");
+  await page.getByRole("button", { name: "Sign out" }).click();
+  await expect(page.getByRole("button", { name: "Sign in", exact: true })).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("button", { name: "Sign in", exact: true })).toBeVisible();
+  await page.getByLabel("Email", { exact: true }).fill(email);
+  await page.getByLabel("Password", { exact: true }).fill(password);
+  await page.getByRole("button", { name: "Sign in", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Integration sample", exact: true })).toBeVisible();
+});
+
+test("invalid provider analysis reaches the client as 502 without saving a revision", async ({ request }) => {
+  const root = "http://127.0.0.1:18300/api/v1/projects";
+  const account = await request.post("http://127.0.0.1:18300/api/v1/auth/register", { data: { email: randomUUID() + "@example.test", password: randomUUID() } });
+  const headers = { Authorization: "Bearer " + (await account.json()).access_token };
+  const created = await request.post(root, { headers, data: { title: "Synthetic", request: "Invalid output scenario" } });
+  expect(created.status()).toBe(201);
+  const url = root + "/" + (await created.json()).id;
+  const analyzed = await request.post(url + "/analyze", { headers, data: { expected_revision: 0 } });
+  expect(analyzed.status()).toBe(502);
+  expect((await (await request.get(url, { headers })).json()).revision).toBe(0);
+});

@@ -1,0 +1,26 @@
+{
+  "baseline": "backend starter v0.1",
+  "note": "SHA-256 of shared files at kit creation; progress and approved updates may change files later.",
+  "sha256": {
+    "AGENTS.md": "00e651980014608e6601680d77630144aa91d9e0e84f218b5d51f03c7bd5efdb",
+    "docs/CONTRACT_CHANGES.md": "bd898cb5352f8ab5bc63923a2429705a8a48ebf0ca3ef9f1bd39a0b24f433fe8",
+    "docs/ai-analysis.schema.json": "838f4621f47c9f3da0257e1af9d8a190ad9d2e510a4db3cf97978c311eb397f7",
+    "docs/api-guide.md": "73a589f4355714c5ba4edcc5ea3c2b7970df5414b5da7528d2395e68ab24da0e",
+    "docs/fixtures/README.md": "95bed3de872c2845b749eaa8e71c5a401fbb0536025b5f63b86201fecd3a4cbc",
+    "docs/fixtures/baseline-approved.json": "95eb9789fcc47e15f12df8bfd072f30c6903aa66b90028d469c360dedc2329b8",
+    "docs/fixtures/clarification-approved.json": "9a10d33740fc3b7d3be9fe2dd033a5a42019c6643b0bc7ee1c327f4fee424d58",
+    "docs/fixtures/clarification-pending.json": "8aecce51d478e0727f01489651c47b0786f7dd488ac216d6c1f9911abe0de132",
+    "docs/fixtures/export-example.md": "f5e06e714eb3d55d76319283c64b52181b7a68da82608f233c1618fc354a0274",
+    "docs/fixtures/health.json": "9e8b037b19903e6f2f5bf1ebd13e58ff07d9fa84a8ce247f995e68f4e310e4dd",
+    "docs/fixtures/project-analyzed.json": "01fc09ccc005a8034b20f50a7ab4c9e27b059801196af6ce7c2be6ec4f5a0875",
+    "docs/fixtures/project-created.json": "3e65fb0152c6f1e1a4db38d051190d6584eca4c9e851f279e48499c8c02c2e54",
+    "docs/fixtures/project-list.json": "cc376d0a2a03fb4f86c85b0894838a6e0f5dc79a1b6a918bbdf885fb2be3685f",
+    "docs/fixtures/risk-resolved.json": "8d4d35c54fd2412f445833cd3ba464ecf91349e0091f93fe7892db6617642ec0",
+    "docs/fixtures/sample-request.json": "42894d2e4ac31be2ede1a2dd94a2dd43ac9fa8398121ec195a3a8d363a26f015",
+    "docs/fixtures/scope-comparison.json": "a14c0a04553b51a77e2522b538682431cf8d6c235eb3325c4cd971a17f99dc08",
+    "docs/fixtures/stale-revision-error.json": "37a895b65042fe9cec70034f27ecb38d8be0cd33d3148be8c08a63b1d293edf0",
+    "docs/fixtures/versions.json": "f2b93e114fc400464564df47729b9cafbc220e438f7ad32505af2c3f36643113",
+    "docs/openapi.json": "32e1f552fe7bdb29e2c364c0c2c1da81538949f647b7dbe35c2d318e1eb98691",
+    "docs/sample-ai-response.json": "191d6cf67eeae3094aff1805093f6a9af596576c11393fe4660f098cc8817852"
+  }
+}

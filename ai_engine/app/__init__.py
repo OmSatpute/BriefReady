@@ -1,0 +1,1 @@
+"""BriefReady AI analysis service."""

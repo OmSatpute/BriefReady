@@ -1,0 +1,67 @@
+{
+  "id": "a6250e4a-ae44-41ca-8648-c2fc32ae4304",
+  "title": "Sample website",
+  "original_request": "Build a five-page website with a contact form. Make it modern and deliver it ASAP.",
+  "revision": 0,
+  "created_at": "2026-12-10T07:59:33.116524+00:00",
+  "updated_at": "2026-12-10T07:59:33.116715+00:00",
+  "project_type": null,
+  "analysis_mode": null,
+  "requirements": [],
+  "questions": [],
+  "risks": [],
+  "dependencies": [],
+  "clarifications": [],
+  "notes": "",
+  "baseline": null,
+  "validation_warnings": [],
+  "readiness": {
+    "score": null,
+    "categories": {
+      "objectives": {
+        "weight": 10,
+        "completeness": 0
+      },
+      "scope": {
+        "weight": 20,
+        "completeness": 0
+      },
+      "functional": {
+        "weight": 20,
+        "completeness": 0
+      },
+      "design": {
+        "weight": 10,
+        "completeness": 0
+      },
+      "timeline": {
+        "weight": 10,
+        "completeness": 0
+      },
+      "budget": {
+        "weight": 10,
+        "completeness": 0
+      },
+      "responsibilities": {
+        "weight": 10,
+        "completeness": 0
+      },
+      "acceptance": {
+        "weight": 10,
+        "completeness": 0
+      }
+    },
+    "counts": {},
+    "critical_blockers": [],
+    "method": "Weighted completeness heuristic; not a feasibility guarantee."
+  },
+  "brief": {
+    "title": "Sample website",
+    "confirmed_requirements": [],
+    "unresolved": [],
+    "user_notes": "",
+    "notes_are_client_confirmed": false
+  },
+  "checklist": [],
+  "impact_map": []
+}
